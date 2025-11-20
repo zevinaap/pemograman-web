@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kota Madiun</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Header */
+        header {
+            background-color: purple;
+            color: white;
+            padding: 40px 0;
+            text-align: center;
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        /* Menu Navigasi */
+        nav {
+            background-color: #fff;
+            padding: 15px;
+            border-bottom: 1px solid #ccc;
+            text-align: left;
+        }
+
+        nav a {
+            text-decoration: none;
+            margin-right: 15px;
+            color: blue;
+            font-size: 17px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Isi Konten */
+        .content {
+            padding: 20px 40px;
+        }
+
+        .content h2 {
+            margin-top: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: purple;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            margin-top: 40px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        Kota Madiun
+    </header>
+
+    <!-- MENU -->
+    <nav>
+        <a href="#">Home</a> |
+        <a href="#">Profil</a> |
+        <a href="#">Wisata</a>
+    </nav>
+
+    <!-- BODY -->
+    <div class="content">
+        <h2>Penjelasan Kota</h2>
+        <p><b>Selamat Datang pada pembelajaran web Kota Madiun</b></p>
+
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Mollitia aut officiis facilis nihil eum dolores suscipit iusto
+            expedita deleniti minus labore molestias alias, quas repellat
+            consectetur voluptate laboriosam! Nemo, nihil!
+        </p>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        Supported By ZevinaAyu.id
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>title</title>
+</head>
+<body>
+    <br>
+    <h1 style="text-align: center;">Selamat Datang Di Website <i>Pembelajaran HTML Dasar - Zevina</i> </h1>
+    <hr>
+    <h2>PENDAHULUAN</h2>
+    <p>Website ini Merupakan <i>Halaman Utama</i> untuk perkenalan apa saja yang harus dipelajari <br>dalam struktur dasar HTML</p>
+    <ul>
+        <li> Latihan 1 </li>
+        <li> Latihan 2 </li>
+        <li> Latihan 3 </li>
+    </ul>
+    <p>Terimakasih anda sudah melihat halaman 1</p>
+    <p>Terimakasih anda sudah melihat <i>halaman</i> 2</p>
+    <p>Terimakasih anda sudah melihat halaman 3</p>
+    <hr>
+    <footer style="text-align: center;">Footer</footer>
+    <hr>
+</body>
+</html>

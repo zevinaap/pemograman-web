@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Title dari websiteku</title>
+    </head>
+    <body>
+        <p>Selamat Pagi Dunia, Hello World!</p>
+        <p>ini adalah paragraf pertama</p>
+        <p>ini adalah paragraf kedua</p>
+        ini adalah paragraf pertama
+        <br />
+        ini adalah paragraf kedua
+    </body>
+</html>

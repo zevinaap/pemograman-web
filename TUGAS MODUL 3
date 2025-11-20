@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tugas Praktikum HTML (A, B, C)</title>
+</head>
+<body>
+
+<h1>Bagian A</h1>
+<h2><b>Zevina Ayu Puspita Anggreini</b></h2>
+<p>
+    contoh penggunaan <b>paragraph</b> dan teks <b>bold</b> 
+    yang sering dipakai untuk menegaskan kata-kata penting nbvkjdahadnkjfnakdjgnksendgkjdenl....jvhfyg
+</p>
+
+<a href="https://www.instagram.com/zevina.ap?igsh=MTl6NGNuancwbzh2cg%3D%3D&utm_source=qr" target="_blank">
+    KEpo in IG ku donggg
+</a>
+<br><br>
+
+<img src="instagram.jpg" alt="Foto ig imoetku" width="200">
+
+<h3>Tabel 3 Kolom 4 Baris</h3>
+<table border="1" cellpadding="5">
+    <tr>
+        <th>Hari</th>
+        <th>Kegiatan</th>
+        <th>Durasi</th>
+    </tr>
+    <tr>
+        <td>Senin</td>
+        <td>jjddvkn</td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td>Selasa</td>
+        <td>knkjgsne</td>
+        <td>1</td>
+    </tr>
+    <tr>
+        <td>Rabu</td>
+        <td>kdfvsd</td>
+        <td>4</td>
+    </tr>
+</table>
+
+<h3>List Huruf Besar Mulai dari Nomor 7</h3>
+<ol type="A" start="7">
+    <li>ayam</li>
+    <li>bubur</li>
+    <li>nasgor</li>
+</ol>
+<hr>
+
+<h1>Bagian B</h1>
+<h2><i>Zevina Ayu Puspita Anggreini</i></h2>
+<p>
+    tulisan <i>italic</i> yang biasanya digunakan 
+    untuk penekanan hal-hal tertentu atau istilah asing kjfjsdejfnaehufaedkjniswngjknklsdewnk
+</p>
+
+<img src="gambar2.jpg" alt="Foto seventeen yg ganteng bgt" width="200">
+<br><br>
+
+
+<a href="https://youtu.be/pS57UX6s-xw?si=yhNZa8BaU81K-dBv" target="_blank">
+    NONTON SEVENTEEN GUYSSSS
+</a>
+
+<h3>Break Contoh:</h3>
+Halo!<br>
+penggunaan break.<br>
+Biasanya dipakai kalau mau bikin baris baru tanpa paragraf<br>
+kjdjfndsjkgnklsmhklsmwekn<br>
+
+<h3>Tabel 4 Kolom 2 Baris</h3>
+<table border="1" cellpadding="5">
+    <tr>
+        <th>Makanan</th>
+        <th>Minuman</th>
+        <th>Waktu</th>
+        <th>Kondisiku</th>
+    </tr>
+    <tr>
+        <td>Ayam Geprek</td>
+        <td>Es Teh</td>
+        <td>Siang</td>
+        <td>Kenyang</td>
+    </tr>
+</table>
+
+<h3>List Romawi Mulai dari Nomor 10</h3>
+<ol type="I" start="10">
+    <li>kuda</li>
+    <li>mangga</li>
+    <li>seblak</li>
+</ol>
+
+<hr>
+<h1>Bagian C</h1>
+<h2><u>Zevina Ayu Puspita Anggreini</u></h2>
+<p>
+     <u>underline</u>
+    untuk menunjukkan informasi penting atau tautan<br>
+    kjnfjkednfjksengkneswkjnsdn
+</p>
+
+<a href="https://www.tiktok.com/@zevina.ap?_r=1&_t=ZS-91X2a9GhkzA" target="_blank">
+    Tiktok jametku
+</a>
+<br><br>
+
+<img src="tiktok.jpg" alt="Foto tiktok" width="200">
+
+<h3>Tabel 1 Kolom 3 Baris</h3>
+<table border="1" cellpadding="5">
+    <tr><th>kuda nil</th></tr>
+    <tr><td>semangka</td></tr>
+    <tr><td>tidur</td></tr>
+    <tr><td>Rebahan</td></tr>
+</table>
+
+<h3>List Huruf Kecil Mulai Nomor 2</h3>
+<ol type="a" start="2">
+    <li>tidur</li>
+    <li>turu</li>
+    <li>main</li>
+</ol>
+
+</body>
+</html>
